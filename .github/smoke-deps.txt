@@ -1,0 +1,2 @@
+# Loaded by the shared compatibility test. plugin.yml declares EnderCore as a hard dependency.
+https://github.com/SlimefunNewHorizons/EnderCore/releases/download/v0.2.0/endercore-0.2.0.jar
